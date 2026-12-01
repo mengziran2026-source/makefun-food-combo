@@ -2,6 +2,7 @@
 
 import os
 
+# Write entry.txt as UTF-8 with no trailing newline.
 LINE = "I smear white miso on a ripe Fuyu persimmon, the paste salting the honeyed flesh until it tastes like a plum that went to finishing school."
 
 
